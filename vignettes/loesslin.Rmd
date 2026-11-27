@@ -73,4 +73,4 @@ plot(grid$carat, out$se.fit, type = "l", xlab = "carat", ylab = "standard error 
 - `predict_se()` changes the default interpolation surface only. For `surface = "direct"` it uses R's calculation and R's workspace.
 - The fit itself comes from `stats::loess()`. The package does not replace `loess()` or `predict()`.
 - Predictions outside the range of the data are `NA`, as in R.
-- Agreement with R bit for bit has been checked on macOS arm64 with R 4.5.2. Other platforms have not been checked yet.
+- Agreement with R bit for bit has been checked on macOS and Linux.

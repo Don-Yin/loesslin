@@ -27,8 +27,7 @@ Data-frame prediction uses \code{\link[stats]{na.pass}}, the default of
 R's loess prediction method. Predictions outside the data range are
 \code{NA} for the interpolation surface. The return value, including names,
 array dimensions, and missing values, matches R's prediction method.
-The implementation has been checked on macOS arm64 with R 4.5.2;
-other platforms have not yet been verified for bit-for-bit agreement.
+Bit-for-bit agreement with R has been checked on macOS and Linux.
 }
 \value{
 A list with the same components as \code{predict(object, newdata, se = TRUE)}:

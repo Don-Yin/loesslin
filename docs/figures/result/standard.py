@@ -112,7 +112,7 @@ def _data(experiment):
         records.append(source_record(lines_path, ["variant", "part", "added", "removed"]))
         styles = {
             "000": {"cache": _style("0", "cache")}, "001": {"actual_vertices": _style("1", "actual vertices")},
-            "002": {"prototype": _style("2", "prototype")}, "005": {"package": _style("P", "this package")},
+            "002": {"prototype": _style("2", "prototype")}, "005": {"package": _style("L", "this package")},
             "006": {"sparse": _style("6", "sparse retention")},
             "007": {"deletions_only": _style("7", "deletions"), "reduced": _style("7", "+ reductions", BEFORE_RED, False)},
             "004": {"cap-67108864": _style("4", "64 MiB"), "cap-65536": _style("4", "cap", "#ee7733", name="64 KiB"),

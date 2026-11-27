@@ -50,7 +50,7 @@ Rscript shared/harness/lines-check.R
 
 - axes are linear.
 - the right panel enlarges the orange box.
-- P denotes the package; other circles use experiment numbers.
+- the hexagon with L denotes the package; circles use experiment numbers.
 - filled and outlined markers separate compared builds.
 
 ## sources

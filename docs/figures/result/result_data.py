@@ -10,6 +10,7 @@ import numpy as np
 from matplotlib.image import BboxImage, imread
 from matplotlib.legend_handler import HandlerBase
 from matplotlib.offsetbox import OffsetImage
+from matplotlib.path import Path as Outline
 from matplotlib.transforms import Bbox, TransformedBbox
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -66,12 +67,18 @@ class _LogoHandler(HandlerBase):
         return [image]
 
 
+# The package's L, as an outline moved right and up of its box so that it looks centred in the hexagon.
+L_MARK = Outline([(x - 0.26, y - 0.45) for x, y in ((0, 0), (0.64, 0), (0.64, 0.15), (0.16, 0.15), (0.16, 1), (0, 1), (0, 0))])
+
+
 def _marker_styles(entry, scale=1.0):
-    """Draw one build's numbered circle as two Line2D marker layers."""
+    """Draw one build's mark as two Line2D marker layers: a numbered circle, or the package's L in a hexagon."""
     colour, filled = entry["color"], entry["filled"]
-    return [{"marker": "o", "markersize": 11 * scale, "color": colour, "markeredgewidth": 1.1,
-             "markerfacecolor": colour if filled else "white"},
-            {"marker": f"$\\mathsf{{{entry['digit']}}}$", "markersize": 6 * scale, "markeredgewidth": 0,
+    package = entry["digit"] == "L"
+    return [{"marker": "h" if package else "o", "markersize": (13 if package else 11) * scale, "color": colour,
+             "markeredgewidth": 1.1, "markerfacecolor": colour if filled else "white"},
+            {"marker": L_MARK if package else f"$\\mathsf{{{entry['digit']}}}$",
+             "markersize": (6.6 if package else 6) * scale, "markeredgewidth": 0,
              "color": "white" if filled else colour, "markerfacecolor": "white" if filled else colour}]
 
 

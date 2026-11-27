@@ -26,6 +26,10 @@ Copyright: 2026 Don Yin; 1998-2026 The R Core Team;
     1989, 1992 AT&T. See inst/COPYRIGHTS for component notices and sources.
 Depends: R (>= 4.5.0)
 Imports: stats
+Suggests: ggplot2, knitr, rmarkdown
+VignetteBuilder: knitr
+URL: https://github.com/Don-Yin/r-loess-linear
+BugReports: https://github.com/Don-Yin/r-loess-linear/issues
 Encoding: UTF-8
 NeedsCompilation: yes
 SystemRequirements: C and Fortran compilers, BLAS, LAPACK

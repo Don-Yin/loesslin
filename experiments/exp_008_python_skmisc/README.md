@@ -6,4 +6,4 @@
 
 Python builds match bit for bit: 238× faster, 1,301× less workspace, and about 1e-14 agreement with R.
 
-[how to run, inputs and outputs](docs/details.md)
+[how to run, numbers and limits](docs/details.md)

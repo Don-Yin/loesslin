@@ -6,4 +6,4 @@
 
 at N=45,000, 233× faster and 1,301× less workspace; this is not a general linear-memory solution.
 
-[how to run, inputs and outputs](docs/details.md)
+[how to run, numbers and limits](docs/details.md)

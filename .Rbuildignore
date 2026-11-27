@@ -10,3 +10,5 @@
 ^\.intermediates$
 ^loesslin_.*[.]tar[.]gz$
 ^loesslin[.]Rcheck$
+^\.cache$
+^\.ruff_cache$

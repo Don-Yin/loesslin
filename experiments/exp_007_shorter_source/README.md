@@ -6,4 +6,4 @@
 
 deletions remove 1,225 lines and retain speed; the additional reductions can be 3.75× slower.
 
-[how to run, inputs and outputs](docs/details.md)
+[how to run, numbers and limits](docs/details.md)

@@ -1,0 +1,76 @@
+---
+title: "Standard errors for loess on large data"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Standard errors for loess on large data}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(collapse = TRUE, comment = "#>", fig.width = 6, fig.height = 3.6,
+                      eval = requireNamespace("ggplot2", quietly = TRUE))
+```
+
+For a loess fit, `predict(fit, newdata, se = TRUE)` requests workspace that grows with the square of the number of observations. `predict_se(fit, newdata)` returns the same list with memory that grows linearly.
+
+## A fit that R cannot finish
+
+The `diamonds` data of ggplot2 hold 53,940 observations.
+
+```{r}
+data(diamonds, package = "ggplot2")
+fit <- loess(price ~ carat, diamonds)
+grid <- data.frame(carat = seq(0.2, 5, length.out = 80))
+```
+
+R stops when asked for the standard errors.
+
+```{r, error = TRUE}
+out <- predict(fit, grid, se = TRUE)
+```
+
+`predict_se()` takes the same fit and the same new data.
+
+```{r}
+library(loesslin)
+out <- predict_se(fit, grid)
+str(out)
+```
+
+## The same values as R
+
+Where R still runs, the two results are identical, here on 5,000 of the observations.
+
+```{r}
+set.seed(1)
+part <- diamonds[sample(nrow(diamonds), 5000), ]
+part_fit <- loess(price ~ carat, part)
+identical(predict(part_fit, grid, se = TRUE), predict_se(part_fit, grid))
+```
+
+## An interval around the fit
+
+The result has the components of R's own, so the usual interval follows.
+
+```{r}
+half <- qt(0.975, out$df) * out$se.fit
+plot(diamonds$carat, diamonds$price, pch = ".", col = "grey70",
+     xlab = "carat", ylab = "price (US$)")
+lines(grid$carat, out$fit)
+lines(grid$carat, out$fit - half, lty = 2)
+lines(grid$carat, out$fit + half, lty = 2)
+```
+
+The standard error is small where the diamonds are many and grows above 2.5 carats, where they are few.
+
+```{r}
+plot(grid$carat, out$se.fit, type = "l", xlab = "carat", ylab = "standard error (US$)")
+```
+
+## Limits
+
+- `predict_se()` changes the default interpolation surface only. For `surface = "direct"` it uses R's calculation and R's workspace.
+- The fit itself comes from `stats::loess()`. The package does not replace `loess()` or `predict()`.
+- Predictions outside the range of the data are `NA`, as in R.
+- Agreement with R bit for bit has been checked on macOS arm64 with R 4.5.2. Other platforms have not been checked yet.

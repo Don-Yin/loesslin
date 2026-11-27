@@ -6,4 +6,4 @@
 
 all 8 variants match R; 7 are kept, with workspace as low as 17.1 MB.
 
-[how to run, inputs and outputs](docs/details.md)
+[how to run, numbers and limits](docs/details.md)

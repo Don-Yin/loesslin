@@ -12,4 +12,4 @@ at N=45,000, the prototype is 978× faster with 504× less workspace.
 
 on 5 of 15 tied inputs, the prototype takes up to 25× R's time.
 
-[how to run, inputs and outputs](docs/details.md)
+[how to run, numbers and limits](docs/details.md)

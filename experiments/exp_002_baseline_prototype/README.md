@@ -6,4 +6,4 @@
 
 at N=45,000, the prototype requests 40.2 MB and takes 22.9 ms with bit-for-bit R output.
 
-[how to run, inputs and outputs](docs/details.md)
+[how to run, numbers and limits](docs/details.md)

@@ -12,4 +12,4 @@ at N=45,000, the package is 968× faster with 1,182× less workspace.
 
 all 15 tied inputs beat R; the smallest speedup is 1.1×.
 
-[how to run, inputs and outputs](docs/details.md)
+[how to run, numbers and limits](docs/details.md)

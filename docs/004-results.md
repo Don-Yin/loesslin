@@ -48,8 +48,8 @@
 - full influence matrices can remain quadratic.
 - tied errors use native standard-error routines for the comparison.
 - tied R times come from a separate run, so their ratios are rough.
-- sparse cost has [two timing states](../experiments/exp_006_sparse_retention/docs/details.md#results).
-- source-line counts and wrapper-mapping limits are in each experiment's details.
+- sparse cost has [two timing states](../experiments/exp_006_sparse_retention/docs/details.md).
+- source-line counts are in each experiment's details.
 
 ## how to read the figures
 

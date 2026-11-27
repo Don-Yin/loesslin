@@ -13,7 +13,7 @@ Rscript shared/harness/lines-check.R
 - the Python experiment uses its declared micromamba environment and requires Clang, GNU Fortran and `patch`.
 - figures require Matplotlib, NumPy and the external `python_plotting_convention` and `slice_zoom` modules.
 - `--no-profile` disables default profiling.
-- run commands and experiment inputs are in each experiment's `docs/details.md`.
+- run commands and numbers are in each experiment's `docs/details.md`.
 
 ## rules
 

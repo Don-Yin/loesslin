@@ -12,4 +12,4 @@ at N=45,000, sparse retention is 925× faster with 1,601× less workspace.
 
 all 15 tied inputs beat R; the last grid still requests 7.5× R's workspace.
 
-[how to run, inputs and outputs](docs/details.md)
+[how to run, numbers and limits](docs/details.md)

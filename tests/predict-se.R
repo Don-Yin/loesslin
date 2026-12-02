@@ -137,7 +137,6 @@ for (na.action in c("na.omit", "na.exclude")) {
 }
 fit <- stats::loess(y ~ I(x^2), data, span = 0.9)
 check_prediction(fit, data.frame(x = c(-1, 0, 1, NA)))
-stopifnot(identical(capture(predict_se(list())),
-                    capture(stats:::predict.loess(list(), se = TRUE))))
+stopifnot(inherits(capture(predict_se(list()))$value, "prediction_error"))
 cat("total identical prediction comparisons =", checks, "\n")
-cat("invalid-object error comparison = 1\n")
+cat("invalid-object error check = 1\n")

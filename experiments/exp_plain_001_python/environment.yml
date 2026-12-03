@@ -1,0 +1,9 @@
+name: r-loess-linear
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - numpy==2.5.0
+      - pyinstrument==5.1.2

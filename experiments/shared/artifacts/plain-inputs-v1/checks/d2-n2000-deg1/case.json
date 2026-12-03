@@ -1,0 +1,14 @@
+{
+  "id": "d2-n2000-deg1",
+  "d": 2,
+  "n": 2000,
+  "m": 80,
+  "span": 0.3,
+  "degree": 1,
+  "cell": 0.2,
+  "vertices": 66,
+  "r": "R version 4.5.2 (2025-10-31)",
+  "matrix_order": "column-major",
+  "endian": "little",
+  "expected": "predict(se=TRUE)$se.fit / fit$s"
+}

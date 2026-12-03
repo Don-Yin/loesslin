@@ -34,6 +34,32 @@ def source_record(relative_path, columns):
             "columns": columns}
 
 
+def plain_result_rows(folder, table, byte_column, method):
+    """Join separate timing and memory measurements, keeping the recorded memory scope explicit."""
+    memory_path = f"{folder}/.results/tables/memory.csv"
+    lines_path = f"{folder}/.results/tables/source-lines.csv"
+    timing = read_csv(table, integer_columns=("N",), numeric_columns=("max_abs_error",))
+    memory = read_csv(memory_path, integer_columns=("N", byte_column), numeric_columns=("max_abs_error",))
+
+    def identity(row):
+        return row["build"], row["N"]
+
+    by_key = {identity(row): row for row in memory}
+    if len(by_key) != len(memory) or set(by_key) != {identity(row) for row in timing}:
+        raise ValueError(f"{memory_path}: memory observations do not match {table}")
+    if any(row["memory_method"] != method for row in memory):
+        raise ValueError(f"{memory_path}: expected memory method {method}")
+    if any(not 0 <= row["max_abs_error"] <= 1e-9 for row in (*timing, *memory)):
+        raise ValueError(f"{table} or {memory_path}: a numerical check exceeded 1e-9")
+    # This is the plotted byte value, not a claim that unlike allocation measurements are equivalent.
+    rows = [{**row, "requested_bytes": by_key[identity(row)][byte_column]} for row in timing]
+    lines = read_csv(lines_path, integer_columns=("physical_lines",))
+    sources = [source_record(table, ["build", "N", "median_seconds", "max_abs_error"]),
+               source_record(memory_path, ["build", "N", byte_column, "memory_method", "max_abs_error"]),
+               source_record(lines_path, ["build", "physical_lines"])]
+    return rows, lines, sources
+
+
 def quiet_axes(ax):
     ax.spines[["top", "right"]].set_visible(False)
     ax.tick_params(labelsize=9)

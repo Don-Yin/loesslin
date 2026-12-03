@@ -16,3 +16,16 @@
 | [exp_008 Python](exp_008_python_skmisc/README.md) | <a href="../docs/assets/exp_008-result.png"><img alt="Python builds" src="../docs/assets/exp_008-result.png" width="400"></a> | cache: same<br>actual: 1,301× less | cache: 130× faster<br>actual: 238× faster | cache: +57 / −20<br>actual: +161 / −75 |
 
 figures use elapsed medians and requested workspace with orange zooms; see the [method](../docs/003-experiment-protocol.md).
+
+## plain: readable teaching methods
+
+| experiment | result | maximum error against R | code lines: full / one predictor |
+| --- | --- | ---: | ---: |
+| [plain 000 R](exp_plain_000_r/README.md) | <a href="../docs/assets/exp_plain_000-result.png"><img alt="Readable R methods" src="../docs/assets/exp_plain_000-result.png" width="400"></a> | 2.387e-15 | 183 / 81 |
+| [plain 001 NumPy](exp_plain_001_python/README.md) | <a href="../docs/assets/exp_plain_001-result.png"><img alt="Readable NumPy methods" src="../docs/assets/exp_plain_001-result.png" width="400"></a> | 2.442e-15 | 156 / 68 |
+
+These agree numerically, not bit for bit; the one-predictor version checks only the six applicable cases.
+
+Figures show physical lines; the table's code-only counts exclude blank and comment-only lines.
+
+The memory panels compare R's native workspace request with either total R heap allocations or peak tracked NumPy bytes. These metrics have different scopes.

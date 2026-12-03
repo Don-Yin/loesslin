@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "artifact_id": "plain-inputs-v1",
+  "producer_experiment": "exp_plain_000_r",
+  "case_count": 9,
+  "growth_sizes": [100, 174, 303, 529, 922, 1606, 2800, 4879, 8503, 14818, 25823, 45000],
+  "files": [
+    {
+      "path": "checks/d1-n100-deg2/case.json",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d1-n100-deg2/x.bin",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d1-n100-deg2/queries.bin",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d1-n100-deg2/expected.bin",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d1-n1000-deg2/case.json",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d1-n1000-deg2/x.bin",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d1-n1000-deg2/queries.bin",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d1-n1000-deg2/expected.bin",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d1-n20000-deg2/case.json",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d1-n20000-deg2/x.bin",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d1-n20000-deg2/queries.bin",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d1-n20000-deg2/expected.bin",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d1-n3000-deg1/case.json",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d1-n3000-deg1/x.bin",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d1-n3000-deg1/queries.bin",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d1-n3000-deg1/expected.bin",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d1-n3000-span75/case.json",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d1-n3000-span75/x.bin",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d1-n3000-span75/queries.bin",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d1-n3000-span75/expected.bin",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d1-n3000-cell05/case.json",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d1-n3000-cell05/x.bin",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d1-n3000-cell05/queries.bin",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d1-n3000-cell05/expected.bin",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d2-n2000-deg2/case.json",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d2-n2000-deg2/x.bin",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d2-n2000-deg2/queries.bin",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d2-n2000-deg2/expected.bin",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d2-n2000-deg1/case.json",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d2-n2000-deg1/x.bin",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d2-n2000-deg1/queries.bin",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d2-n2000-deg1/expected.bin",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d2-n4000-cell05/case.json",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d2-n4000-cell05/x.bin",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d2-n4000-cell05/queries.bin",
+      "storage": "git"
+    },
+    {
+      "path": "checks/d2-n4000-cell05/expected.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n100/case.json",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n100/x.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n100/queries.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n100/expected.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n174/case.json",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n174/x.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n174/queries.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n174/expected.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n303/case.json",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n303/x.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n303/queries.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n303/expected.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n529/case.json",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n529/x.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n529/queries.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n529/expected.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n922/case.json",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n922/x.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n922/queries.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n922/expected.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n1606/case.json",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n1606/x.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n1606/queries.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n1606/expected.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n2800/case.json",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n2800/x.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n2800/queries.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n2800/expected.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n4879/case.json",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n4879/x.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n4879/queries.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n4879/expected.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n8503/case.json",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n8503/x.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n8503/queries.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n8503/expected.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n14818/case.json",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n14818/x.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n14818/queries.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n14818/expected.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n25823/case.json",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n25823/x.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n25823/queries.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n25823/expected.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n45000/case.json",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n45000/x.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n45000/queries.bin",
+      "storage": "git"
+    },
+    {
+      "path": "growth/n45000/expected.bin",
+      "storage": "git"
+    },
+    {
+      "path": "index.tsv",
+      "storage": "git"
+    }
+  ],
+  "input": {
+    "check_seed": "20261118 + n + 10*d + degree",
+    "growth_seed": 20261105,
+    "case_generator": "shared/plain/inputs.R",
+    "reference": "R predict(se=TRUE)",
+    "normalization": "x and queries divided by fit$divisor; answer is se.fit / residual.scale"
+  },
+  "runtime": {
+    "r": "R version 4.5.2 (2025-10-31)",
+    "OMP_NUM_THREADS": "1"
+  }
+}

@@ -1,0 +1,85 @@
+path	upstream_path	producer_job
+checks/d1-n100-deg2/case.json	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d1-n100-deg2/x.bin	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d1-n100-deg2/queries.bin	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d1-n100-deg2/expected.bin	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d1-n1000-deg2/case.json	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d1-n1000-deg2/x.bin	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d1-n1000-deg2/queries.bin	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d1-n1000-deg2/expected.bin	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d1-n20000-deg2/case.json	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d1-n20000-deg2/x.bin	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d1-n20000-deg2/queries.bin	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d1-n20000-deg2/expected.bin	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d1-n3000-deg1/case.json	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d1-n3000-deg1/x.bin	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d1-n3000-deg1/queries.bin	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d1-n3000-deg1/expected.bin	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d1-n3000-span75/case.json	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d1-n3000-span75/x.bin	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d1-n3000-span75/queries.bin	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d1-n3000-span75/expected.bin	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d1-n3000-cell05/case.json	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d1-n3000-cell05/x.bin	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d1-n3000-cell05/queries.bin	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d1-n3000-cell05/expected.bin	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d2-n2000-deg2/case.json	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d2-n2000-deg2/x.bin	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d2-n2000-deg2/queries.bin	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d2-n2000-deg2/expected.bin	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d2-n2000-deg1/case.json	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d2-n2000-deg1/x.bin	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d2-n2000-deg1/queries.bin	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d2-n2000-deg1/expected.bin	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d2-n4000-cell05/case.json	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d2-n4000-cell05/x.bin	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d2-n4000-cell05/queries.bin	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+checks/d2-n4000-cell05/expected.bin	shared/plain/inputs.R:plain_check_input (original fixtures/make-cases.R, 2026-11-18)	Rscript experiments/exp_plain_000_r/run.R
+growth/n100/case.json	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n100/x.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n100/queries.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n100/expected.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n174/case.json	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n174/x.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n174/queries.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n174/expected.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n303/case.json	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n303/x.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n303/queries.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n303/expected.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n529/case.json	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n529/x.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n529/queries.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n529/expected.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n922/case.json	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n922/x.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n922/queries.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n922/expected.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n1606/case.json	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n1606/x.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n1606/queries.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n1606/expected.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n2800/case.json	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n2800/x.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n2800/queries.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n2800/expected.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n4879/case.json	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n4879/x.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n4879/queries.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n4879/expected.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n8503/case.json	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n8503/x.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n8503/queries.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n8503/expected.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n14818/case.json	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n14818/x.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n14818/queries.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n14818/expected.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n25823/case.json	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n25823/x.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n25823/queries.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n25823/expected.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n45000/case.json	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n45000/x.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n45000/queries.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R
+growth/n45000/expected.bin	shared/harness/common.R:toby_data; experiments/shared/artifacts/r-growth/predictions.rds	Rscript experiments/exp_plain_000_r/run.R

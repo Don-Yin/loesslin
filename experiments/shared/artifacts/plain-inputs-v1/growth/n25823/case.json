@@ -1,0 +1,14 @@
+{
+  "id": "n25823",
+  "d": 1,
+  "n": 25823,
+  "m": 80,
+  "span": 0.5,
+  "degree": 2,
+  "cell": 0.2,
+  "vertices": 17,
+  "r": "R version 4.5.2 (2025-10-31)",
+  "matrix_order": "column-major",
+  "endian": "little",
+  "expected": "predict(se=TRUE)$se.fit / fit$s"
+}

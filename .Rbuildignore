@@ -13,3 +13,4 @@
 ^\.cache$
 ^\.ruff_cache$
 ^tests/plain-harness[.]R$
+^README[.]md$

@@ -6,4 +6,4 @@
 
 The full and one-predictor methods use 156 / 68 code lines and agree with R to about 2.44e-15, not bit for bit.
 
-[how to run, numbers and limits](docs/details.md)
+[step-by-step walkthrough](docs/loess-walkthrough.ipynb) · [how to run, numbers and limits](docs/details.md)

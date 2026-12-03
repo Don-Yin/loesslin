@@ -1,17 +1,18 @@
 """Display code for loess-walkthrough.ipynb: inputs, source excerpts, paired plots, checks."""
 
 import inspect
+import io
 import json
 import sys
-from base64 import b64encode
 from difflib import SequenceMatcher
-from html import escape
 from pathlib import Path
 
 import matplotlib.pyplot as plt
 import numpy as np
-from IPython.display import HTML, display
+from IPython.display import Image as DisplayImage, display
+from matplotlib import font_manager
 from matplotlib.patches import Rectangle
+from PIL import Image, ImageDraw, ImageFont
 
 HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE.parent))
@@ -44,44 +45,74 @@ def changed_lines():
 
 
 CHANGED = changed_lines()
+FONT_REG = ImageFont.truetype(font_manager.findfont("DejaVu Sans"), 28)
+FONT_BOLD = ImageFont.truetype(font_manager.findfont("DejaVu Sans:weight=bold"), 28)
+FONT_HEAD = ImageFont.truetype(font_manager.findfont("DejaVu Sans:weight=bold"), 34)
+
+
+def hex_rgb(color):
+    return tuple(int(color[i:i + 2], 16) for i in (1, 3, 5))
 
 
 def source_lines(module, ranges, color):
     """Return screenshots of the selected source lines, tinting those the other file lacks."""
     name = module.__name__.rsplit(".", 1)[-1]
+    rgba_tint = (*hex_rgb(color), round(255 * 0.16))
     shots = []
     for a, b in ranges:
-        raw = (HERE / f"code-shots/{name}-{a}-{b}.png").read_bytes()
-        width = int.from_bytes(raw[16:20], "big") // 2
-        share = 100 / (b - a + 1)
-        bands = "".join(
-            f'<div style="position:absolute;left:0;right:0;top:{(line - a) * share}%;'
-            f'height:{share}%;background:{color};opacity:.16;"></div>'
-            for line in range(a, b + 1) if line in CHANGED[module])
-        shots.append(f'<div style="position:relative;width:{width}px;max-width:100%;margin:0 0 8px;">'
-                     f'<img src="data:image/png;base64,{b64encode(raw).decode("ascii")}" '
-                     f'alt="{name}.py lines {a} to {b}" style="display:block;width:100%;">'
-                     f'{bands}</div>')
-    return "".join(shots)
+        shot = Image.open(HERE / f"code-shots/{name}-{a}-{b}.png").convert("RGBA")
+        overlay = Image.new("RGBA", shot.size, (0, 0, 0, 0))
+        draw = ImageDraw.Draw(overlay)
+        step = shot.height / (b - a + 1)
+        for line in range(a, b + 1):
+            if line in CHANGED[module]:
+                y0 = round((line - a) * step)
+                y1 = round((line - a + 1) * step)
+                draw.rectangle([0, y0, shot.width, y1], fill=rgba_tint)
+        shots.append(Image.alpha_composite(shot, overlay).convert("RGB"))
+    return shots
 
 
 def show_code(left, right, left_new, right_new):
-    """Show both source excerpts side by side, each with what the step adds to that side's memory."""
-    blocks = []
+    """Show both source excerpts side by side as one PNG so Jupyter and GitHub render identically."""
+    shot_w = 1205
+    pad_x, gap, header_h, footer_h, shot_gap = 18, 28, 62, 62, 16
+    box_w = shot_w + 2 * pad_x
+    rendered = []
     for module, label, color, lines, keeps in zip(
             MODULES, SIDES, COLORS, (left, right), (left_new, right_new), strict=True):
-        code = (f'<div style="padding:2px 4px;color:#666;font-size:13px;">{escape(lines)}</div>'
-                if isinstance(lines, str) else source_lines(module, lines, color))
-        blocks.append(f"""
-        <div style="display:flex;flex-direction:column;min-width:0;border:1px solid #ddd;
-                    background:#fff;color:#000;">
-          <div style="padding:8px 10px 4px;font-weight:700;color:{color};">{label}</div>
-          <div style="flex:1;padding:4px 6px 2px;">{code}</div>
-          <div style="border-top:1px solid #ddd;padding:7px 10px;font-size:13px;">
-            <b>new in memory:</b> {escape(keeps)}</div>
-        </div>""")
-    display(HTML('<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));'
-                 'gap:12px;text-align:left;">' + "".join(blocks) + "</div>"))
+        body = lines if isinstance(lines, str) else source_lines(module, lines, color)
+        body_h = 56 if isinstance(body, str) else (
+            sum(im.height for im in body) + shot_gap * max(0, len(body) - 1) + 16)
+        rendered.append((label, color, body, keeps, body_h))
+
+    max_body = max(item[4] for item in rendered)
+    box_h = header_h + max_body + footer_h
+    canvas = Image.new("RGB", (2 * box_w + gap, box_h), "white")
+    draw = ImageDraw.Draw(canvas)
+
+    for col, (label, color, body, keeps, _) in enumerate(rendered):
+        x0 = col * (box_w + gap)
+        x1 = x0 + box_w - 1
+        draw.rectangle([x0, 0, x1, box_h - 1], outline="#dddddd", width=2)
+        draw.text((x0 + pad_x, 14), label, fill=color, font=FONT_HEAD)
+        y = header_h
+        if isinstance(body, str):
+            draw.text((x0 + pad_x, y + 6), body, fill="#666666", font=FONT_REG)
+        else:
+            for shot in body:
+                canvas.paste(shot, (x0 + pad_x, y))
+                y += shot.height + shot_gap
+        fy = box_h - footer_h
+        draw.line([(x0 + 1, fy), (x1 - 1, fy)], fill="#dddddd", width=2)
+        prefix = "new in memory: "
+        draw.text((x0 + pad_x, fy + 16), prefix, fill="#000000", font=FONT_BOLD)
+        pw = round(draw.textlength(prefix, font=FONT_BOLD))
+        draw.text((x0 + pad_x + pw, fy + 16), keeps, fill="#000000", font=FONT_REG)
+
+    buf = io.BytesIO()
+    canvas.save(buf, format="PNG", optimize=True)
+    display(DisplayImage(data=buf.getvalue(), retina=True))
 
 
 def check(reference, left, right):

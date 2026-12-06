@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "id": "0001",
+  "title": "Cell-Gram quadratic form and complexity bounds",
+  "status": "RESULT",
+  "entry": "CellGramBound.lean"
+}

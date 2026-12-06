@@ -16,3 +16,4 @@ __pycache__/
 pyrightconfig.json
 .cache/
 .ruff_cache/
+.lake/

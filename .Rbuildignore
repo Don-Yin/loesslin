@@ -1,4 +1,5 @@
 ^experiments$
+^lean-proofs$
 ^docs$
 ^COPYING(-GPL-3)?$
 ^shared$

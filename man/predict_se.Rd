@@ -20,7 +20,9 @@ The interpolation surface stores compact local fit records and reconstructs
 coefficient blocks in the original arithmetic order, rather than reserving
 the quadratic standard-error workspace used by R. Retained coefficients
 are limited to 64 MiB. The fit is computed by \code{stats::loess};
-this package does not replace \code{loess} or register a prediction method.
+this package does not replace \code{stats::loess} or
+\code{stats::predict.loess}. See \code{\link{geom_smooth_loesslin}} for
+a \code{ggplot2} layer using \code{predict_se}.
 The direct surface retains R's standard calculation and its workspace.
 
 Data-frame prediction uses \code{\link[stats]{na.pass}}, the default of
@@ -36,7 +38,8 @@ A list with the same components as \code{predict(object, newdata, se = TRUE)}:
 \item{residual.scale}{The residual scale estimate of the fit.}
 \item{df}{Estimated degrees of freedom for the standard-error estimate.}
 }
-\seealso{\code{\link[stats]{loess}}, \code{\link[stats]{predict.loess}}}
+\seealso{\code{\link{geom_smooth_loesslin}},
+\code{\link[stats]{loess}}, \code{\link[stats]{predict.loess}}}
 \examples{
 x <- seq(-2, 2, length.out = 100)
 data <- data.frame(x = x, y = sin(x) + cos(7 * x)/10)

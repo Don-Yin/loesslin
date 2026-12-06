@@ -1,3 +1,5 @@
 useDynLib(loesslin, .registration = TRUE, .fixes = "C_")
+export(geom_smooth_loesslin)
 export(predict_se)
-importFrom(stats, delete.response, model.frame, na.pass, terms)
+S3method(predict, loesslin)
+importFrom(stats, delete.response, model.frame, na.pass, predict, qt, terms)

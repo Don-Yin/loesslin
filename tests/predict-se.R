@@ -3,7 +3,8 @@ predict_before <- find("predict")
 library(loesslin)
 stopifnot(identical(find("loess"), loess_before))
 stopifnot(identical(find("predict"), predict_before))
-stopifnot(identical(getNamespaceExports("loesslin"), "predict_se"))
+stopifnot(identical(sort(getNamespaceExports("loesslin")),
+                    c("geom_smooth_loesslin", "predict_se")))
 
 capture <- function(expr) {
     warnings <- character()

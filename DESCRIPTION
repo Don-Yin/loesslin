@@ -1,7 +1,7 @@
 Package: loesslin
 Type: Package
 Title: Memory-Efficient Standard Errors for Loess Predictions
-Version: 0.0.1
+Version: 0.0.1.9000
 Authors@R: c(
     person("Don", "Yin", email = "Don_Yin@outlook.com",
            role = c("aut", "cre", "cph")),
@@ -28,8 +28,8 @@ Depends: R (>= 4.5.0)
 Imports: stats
 Suggests: ggplot2, knitr, rmarkdown
 VignetteBuilder: knitr
-URL: https://github.com/Don-Yin/r-loess-linear
-BugReports: https://github.com/Don-Yin/r-loess-linear/issues
+URL: https://github.com/Don-Yin/loesslin
+BugReports: https://github.com/Don-Yin/loesslin/issues
 Encoding: UTF-8
 NeedsCompilation: yes
 SystemRequirements: C and Fortran compilers, BLAS, LAPACK

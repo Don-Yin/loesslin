@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use loesslin in your work, please cite it as below."
+type: software
+title: "loesslin: Memory-Efficient Standard Errors for Loess Predictions"
+authors:
+  - family-names: "Yin"
+    given-names: "Don"
+    orcid: "https://orcid.org/0000-0002-8971-1057"
+    email: "dy323@cam.ac.uk"
+    affiliation: "Department of Clinical Neurosciences, University of Cambridge"
+repository-code: "https://github.com/Don-Yin/loesslin"
+url: "https://github.com/Don-Yin/loesslin"
+license: "GPL-2.0-or-later"
+version: "0.0.1.9000"
+keywords:
+  - R
+  - loess
+  - local regression
+  - standard errors
+  - linear memory

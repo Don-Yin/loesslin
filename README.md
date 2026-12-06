@@ -2,9 +2,9 @@
 
 exact standard errors for R's `loess`, with memory that grows linearly with observations.
 
-<a href="docs/assets/exp_005-result.png"><img alt="R and loesslin" src="docs/assets/exp_005-result.png" width="600"></a>
+<a href="docs/assets/diamonds-growth.png"><img alt="R and loesslin on diamonds (linear and log-log scales)" src="docs/assets/diamonds-growth.png" width="680"></a>
 
-at N = 45,000: 968× faster than R with 1,182× less memory, bit for bit. [all experiments](experiments/README.md)
+on `ggplot2::diamonds` at N = 37,833 (R's 32-bit limit): over 400× faster than R with over 2,100× less workspace, bit for bit; all 53,940 rows finish in about 40 ms (~14.2 MB). [all experiments](experiments/README.md)
 
 ## install
 
